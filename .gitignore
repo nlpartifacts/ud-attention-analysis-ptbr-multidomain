@@ -1,0 +1,55 @@
+cat > .gitignore <<'EOF'
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter checkpoints anywhere
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Directories that should NOT be versioned
+dante_treebank/
+poetisa/
+bertimbau-attention-analysis/
+
+# Root-level article/material files not intended for anonymous code repository
+/*.tex
+/prompt.txt
+
+# Root-level figures/documents not intended for repository
+/*.png
+/*.jpg
+/*.jpeg
+/*.svg
+/*.pdf
+
+# Large/generated tabular outputs
+outputs/**/*.csv
+outputs/**/*.tsv
+outputs/**/*.json
+outputs/**/*.jsonl
+outputs/**/*.xlsx
+outputs/**/*.parquet
+outputs/**/*.pkl
+outputs/**/*.pickle
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+EOF
